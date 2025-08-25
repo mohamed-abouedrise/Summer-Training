@@ -1,0 +1,10 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP16F877A -DL -O11111114 -fo8 -N"X:\Projects\summer training project\summer training.mcppi" -SP"C:\users\mohamed\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\users\mohamed\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" -SP"X:\Projects\summer training project\" -IP"X:\Projects\summer training project\" "gpio.c" "Main.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl"	 
+diagnostics: 0	122	Compilation Started	stdint.h
+diagnostics: 150	123	Compiled Successfully	gpio.c
+diagnostics: 0	122	Compilation Started	stdint.h
+diagnostics: 115	123	Compiled Successfully	Main.c
+diagnostics: 0	127	All files Compiled in 255 ms	 
+diagnostics: 0	125	Project Linked Successfully	summer training.mcppi
+diagnostics: 0	128	Linked in 24 ms	 
+diagnostics: 0	129	Project 'summer training.mcppi' completed: 298 ms	 
+diagnostics: 0	103	Finished successfully: 18 Aug 2025, 21:45:01	summer training.mcppi
